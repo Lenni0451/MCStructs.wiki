@@ -17,5 +17,7 @@
 ``MCStructs-nbt`` 
 
 # SNBT
-``MCStructs-data`` 
+``MCStructs-snbt`` 
+
 # Text
+``MCStructs-text`` 
