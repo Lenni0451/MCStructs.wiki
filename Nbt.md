@@ -1,4 +1,3 @@
-# Nbt
 There are 12 Nbt Tags implemented:
  - ByteTag
  - ShortTag
