@@ -1,4 +1,3 @@
-# Home
 Welcome to the MCStructs wiki!\
 You can find basic information about all parts of the project here and how to use them.\
 The code snipets you find on the wiki pages for each module are not complete, but should give you a good idea of how to use the module.\
