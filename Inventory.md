@@ -1,4 +1,3 @@
-# Inventory
 The inventory module is a complete reimplementation of the minecraft inventory handling code
 
 ## Inventory Holder
