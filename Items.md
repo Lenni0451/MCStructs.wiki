@@ -1,4 +1,3 @@
-# Items
 To do anything with items you need to create an ItemRegistry instance and fill it with item data.
 
 ## Creating an ItemRegistry
