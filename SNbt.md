@@ -1,4 +1,3 @@
-# SNbt
 Parsing SNbt is similar to parsing Text.\
 The SNbtSerializer class contains all serializers for all versions.
  - V1_7
