@@ -1,4 +1,3 @@
-# Text
 ## Components
 The following text components are implemented:
  - StringComponent
