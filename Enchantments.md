@@ -1,4 +1,3 @@
-# Enchantments
 Enchantments are managed by the ``EnchantmentRegistry``. There are no enchantments registered by default. You have to register them yourself.
 
 ## Creating an Enchantment
