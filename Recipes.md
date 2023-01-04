@@ -1,4 +1,3 @@
-# Recipes
 The recipes module contains only the dynamic recipes. The other recipes have to be added manually.\
 To do anything with recipes you need to create a class extending the ``ARecipeRegistry`` class or use a pre-made class for a specific version.\
 Pre-made classes:
