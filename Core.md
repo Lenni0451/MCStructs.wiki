@@ -1,4 +1,3 @@
-# Core
 ## Identifier
 The Identifier is an unique id used by minecraft.\
 You can create one using the ``of`` or the ``tryOf`` method.\
