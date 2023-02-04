@@ -33,32 +33,36 @@ Nbt Numbers have the following util methods:
  - numberValue()
 
 ## Reading/Writing
-To read and write Nbt from/to a byte stream you can use the ``NbtIO`` class.
+To read and write Nbt from/to a byte stream you can use the ``NbtIO`` class.\
+There is currently only one implementation for the Java Edition ``NbtIO.JAVA``.\
+To create your own implementation you need two classes with the following interfaces implemented:
+ - INbtReader
+ - INbtWriter
 
 ### Read/Write Files
 Reading Files:
 ````java
-NbtIO.readFile(file, nbtReadTracker); //Read an uncompressed file
-NbtIO.readCompressedFile(file, nbtReadTracker); //Read a gzip compressed file
-NbtIO.readFile(file, compressed, nbtReadTracker); //Read a file with or without compression
+NbtIO.JAVA.readFile(file, nbtReadTracker); //Read an uncompressed file
+NbtIO.JAVA.readCompressedFile(file, nbtReadTracker); //Read a gzip compressed file
+NbtIO.JAVA.readFile(file, compressed, nbtReadTracker); //Read a file with or without compression
 ````
 Writing Files:
 ````java
-NbtIO.writeFile(file, rootTagName, nbtTag); //Write an uncompressed file
-NbtIO.writeCompressedFile(file, rootTagName, nbtTag); //Write a gzip compressed file
-NbtIO.writeFile(file, rootTagName, nbtTag, compressed); //Write a file with or without compression
+NbtIO.JAVA.writeFile(file, rootTagName, nbtTag); //Write an uncompressed file
+NbtIO.JAVA.writeCompressedFile(file, rootTagName, nbtTag); //Write a gzip compressed file
+NbtIO.JAVA.writeFile(file, rootTagName, nbtTag, compressed); //Write a file with or without compression
 ````
 
 ### Read/Write Streams
 Reading Streams:
 ````java
-NbtIO.read(inputStream, compressed, nbtReadTracker); //Read a stream with or without compression
-NbtIO.read(dataInput, nbtReadTracker); //Read a data input
+NbtIO.JAVA.read(inputStream, compressed, nbtReadTracker); //Read a stream with or without compression
+NbtIO.JAVA.read(dataInput, nbtReadTracker); //Read a data input
 ````
 Writing Streams:
 ````java
-NbtIO.write(outputStream, rootTagName, nbtTag, compressed); //Write a stream with or without compression
-NbtIO.write(dataOutput, rootTagName, nbtTag); //Write a data output
+NbtIO.JAVA.write(outputStream, rootTagName, nbtTag, compressed); //Write a stream with or without compression
+NbtIO.JAVA.write(dataOutput, rootTagName, nbtTag); //Write a data output
 ````
 
 ### NbtReadTracker
