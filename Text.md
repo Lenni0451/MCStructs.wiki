@@ -79,3 +79,17 @@ To deserialize a text component you can use the following methods:
  - deserializeReader(string, lenient)
 
 All methods can throw a ``JsonParseException`` if the json is not a valid text component.
+
+## Text Codecs
+In minecraft 1.20.3+ text component serialization is done using codecs.\
+To support this change the new serializers are in the ``TextComponentCodec`` class now. The new codec serializers have a ``TextComponentSerializer`` associated with them.\
+If you want to serializer/deserialize text components to/from nbt you need to use the new codec class.
+
+Methods for deserialization:
+ - deserializeNbt(string)
+ - deserializeNbtTree(iNbtTag)
+ - deserialize(iNbtTag)
+
+Methods for serialization:
+ - serializeNbt(textComponent)
+ - serializeNbtString(textComponent)
