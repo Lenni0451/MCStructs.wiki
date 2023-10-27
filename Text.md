@@ -61,6 +61,8 @@ All default serializers are implemented in the ``TextComponentSerializer`` class
  - V1_16
  - V1_17
  - V1_18
+ - V1_19_4
+ - V1_20_3
 
 ### Serializing
 To serialize a text component you can use the following methods:
@@ -71,6 +73,7 @@ To serialize a text component you can use the following methods:
 To deserialize a text component you can use the following methods:
  - deserialize(string)
  - deserialize(jsonElement)
+ - deserializeParser(string)
  - deserializeReader(string)
  - deserializeLenientReader(string)
  - deserializeReader(string, lenient)
