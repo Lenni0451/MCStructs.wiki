@@ -72,3 +72,7 @@ This prevents potential crashes when reading user generated (potentially malicio
 When creating a NbtReadTracker you can specify the maximum size in bytes and the maximum depth of the Nbt tree.\
 An ``IllegalStateException`` is thrown when the maximum size or depth is exceeded.\
 If you don't want to limit the size you can use ``NbtReadTracker.unlimited()`` (depth is still limited to 512).
+
+### Nameless Tags
+Minecraft 1.20.2 introduced nameless tags for the network protocol.\
+To read/write those tags you can use the ``NbtIO.JAVA.readUnnamed()`` and ``NbtIO.JAVA.writeUnnamed()`` methods.
